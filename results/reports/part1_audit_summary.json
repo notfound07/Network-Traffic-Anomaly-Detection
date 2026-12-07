@@ -1,0 +1,569 @@
+{
+  "generated_at_utc": "2026-12-07T14:31:49.954536+00:00",
+  "raw_audit": {
+    "ingestion": {
+      "coverage": {
+        "raw_dir": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw",
+        "discovered_files": [
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv",
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv",
+          "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/raw/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv"
+        ],
+        "discovered_count": 8,
+        "matched_official_files": [
+          "Monday-WorkingHours.pcap_ISCX.csv",
+          "Tuesday-WorkingHours.pcap_ISCX.csv",
+          "Wednesday-workingHours.pcap_ISCX.csv",
+          "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+        ],
+        "missing_official_files": [],
+        "extra_files": [],
+        "is_complete_official_set": true
+      },
+      "files": [
+        {
+          "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "rows": 225745,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        },
+        {
+          "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "rows": 286467,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        },
+        {
+          "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "rows": 191033,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        },
+        {
+          "file_name": "Monday-WorkingHours.pcap_ISCX.csv",
+          "rows": 529918,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        },
+        {
+          "file_name": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "rows": 288602,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        },
+        {
+          "file_name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "rows": 170366,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        },
+        {
+          "file_name": "Tuesday-WorkingHours.pcap_ISCX.csv",
+          "rows": 445909,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        },
+        {
+          "file_name": "Wednesday-workingHours.pcap_ISCX.csv",
+          "rows": 692703,
+          "raw_columns": 79,
+          "normalized_columns": 78,
+          "dropped_duplicate_columns": [
+            "Fwd Header Length.1"
+          ],
+          "encoding_used": "utf-8"
+        }
+      ],
+      "combined_rows": 2830743,
+      "combined_columns": 78,
+      "memory_mb": 1833.88
+    },
+    "shape": {
+      "rows": 2830743,
+      "columns": 78
+    },
+    "feature_count": 77,
+    "feature_names": [
+      "Destination Port",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean",
+      "Fwd Packet Length Std",
+      "Bwd Packet Length Max",
+      "Bwd Packet Length Min",
+      "Bwd Packet Length Mean",
+      "Bwd Packet Length Std",
+      "Flow Bytes/s",
+      "Flow Packets/s",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Flow IAT Max",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Mean",
+      "Fwd IAT Std",
+      "Fwd IAT Max",
+      "Fwd IAT Min",
+      "Bwd IAT Total",
+      "Bwd IAT Mean",
+      "Bwd IAT Std",
+      "Bwd IAT Max",
+      "Bwd IAT Min",
+      "Fwd PSH Flags",
+      "Bwd PSH Flags",
+      "Fwd URG Flags",
+      "Bwd URG Flags",
+      "Fwd Header Length",
+      "Bwd Header Length",
+      "Fwd Packets/s",
+      "Bwd Packets/s",
+      "Min Packet Length",
+      "Max Packet Length",
+      "Packet Length Mean",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "FIN Flag Count",
+      "SYN Flag Count",
+      "RST Flag Count",
+      "PSH Flag Count",
+      "ACK Flag Count",
+      "URG Flag Count",
+      "CWE Flag Count",
+      "ECE Flag Count",
+      "Down/Up Ratio",
+      "Average Packet Size",
+      "Avg Fwd Segment Size",
+      "Avg Bwd Segment Size",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate",
+      "Subflow Fwd Packets",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "act_data_pkt_fwd",
+      "min_seg_size_forward",
+      "Active Mean",
+      "Active Std",
+      "Active Max",
+      "Active Min",
+      "Idle Mean",
+      "Idle Std",
+      "Idle Max",
+      "Idle Min"
+    ],
+    "memory_mb": 1833.93,
+    "label_column_present": true,
+    "raw_unique_labels": [
+      "BENIGN",
+      "Bot",
+      "DDoS",
+      "DoS GoldenEye",
+      "DoS Hulk",
+      "DoS Slowhttptest",
+      "DoS slowloris",
+      "FTP-Patator",
+      "Heartbleed",
+      "Infiltration",
+      "PortScan",
+      "SSH-Patator",
+      "Web Attack \ufffd Brute Force",
+      "Web Attack \ufffd Sql Injection",
+      "Web Attack \ufffd XSS"
+    ],
+    "missing_values_total": 1358,
+    "missing_values_by_column": {
+      "Flow Bytes/s": 1358
+    },
+    "infinite_values_total": 4376,
+    "infinite_values_by_column": {
+      "Flow Bytes/s": 1509,
+      "Flow Packets/s": 2867
+    },
+    "duplicate_rows_count": 308381,
+    "duplicate_rows_percentage": 10.894,
+    "non_numeric_feature_columns": [],
+    "sentinel_negative_columns": {
+      "Init_Win_bytes_forward": 1001189,
+      "Init_Win_bytes_backward": 1441552
+    },
+    "unexpected_negative_columns": {
+      "Flow Duration": 115,
+      "Flow Bytes/s": 85,
+      "Flow Packets/s": 115,
+      "Flow IAT Mean": 115,
+      "Flow IAT Max": 115,
+      "Flow IAT Min": 2891,
+      "Fwd IAT Min": 17,
+      "Fwd Header Length": 35,
+      "Bwd Header Length": 22,
+      "min_seg_size_forward": 35
+    },
+    "multiclass_distribution": {
+      "BENIGN": {
+        "count": 2273097,
+        "percentage": 80.3004
+      },
+      "DoS Hulk": {
+        "count": 231073,
+        "percentage": 8.163
+      },
+      "PortScan": {
+        "count": 158930,
+        "percentage": 5.6144
+      },
+      "DDoS": {
+        "count": 128027,
+        "percentage": 4.5227
+      },
+      "DoS GoldenEye": {
+        "count": 10293,
+        "percentage": 0.3636
+      },
+      "FTP-Patator": {
+        "count": 7938,
+        "percentage": 0.2804
+      },
+      "SSH-Patator": {
+        "count": 5897,
+        "percentage": 0.2083
+      },
+      "DoS slowloris": {
+        "count": 5796,
+        "percentage": 0.2048
+      },
+      "DoS Slowhttptest": {
+        "count": 5499,
+        "percentage": 0.1943
+      },
+      "Bot": {
+        "count": 1966,
+        "percentage": 0.0695
+      },
+      "Web Attack - Brute Force": {
+        "count": 1507,
+        "percentage": 0.0532
+      },
+      "Web Attack - XSS": {
+        "count": 652,
+        "percentage": 0.023
+      },
+      "Infiltration": {
+        "count": 36,
+        "percentage": 0.0013
+      },
+      "Web Attack - Sql Injection": {
+        "count": 21,
+        "percentage": 0.0007
+      },
+      "Heartbleed": {
+        "count": 11,
+        "percentage": 0.0004
+      }
+    },
+    "binary_distribution": {
+      "Normal": {
+        "count": 2273097,
+        "percentage": 80.3004
+      },
+      "Anomalous": {
+        "count": 557646,
+        "percentage": 19.6996
+      }
+    },
+    "binary_imbalance_ratio": 4.0762
+  },
+  "suitability": {
+    "is_suitable": true,
+    "checks": [
+      {
+        "criterion": "Labelled traffic records present",
+        "passed": true,
+        "detail": "Label column present=True, labelled_rows=2830743"
+      },
+      {
+        "criterion": "Both Normal and Anomalous classes present",
+        "passed": true,
+        "detail": "Normal=2273097, Anomalous=557646"
+      },
+      {
+        "criterion": "Adequate sample volume (>= 1000 rows)",
+        "passed": true,
+        "detail": "Observed rows=2830743"
+      },
+      {
+        "criterion": "Relevant flow/packet feature count (>= 10 features)",
+        "passed": true,
+        "detail": "Observed features=77"
+      }
+    ],
+    "warnings": [
+      "Contains 1358 missing and 4376 infinite values requiring cleaning.",
+      "Contains 308381 exact duplicate rows (10.894%) requiring deduplication prior to splitting.",
+      "Significant binary class imbalance detected (ratio=4.0762:1); requires stratified splitting and training-only imbalance handling."
+    ],
+    "summary": "SUITABLE: Dataset satisfies all project requirements after cleaning and imbalance handling."
+  },
+  "cleaning_report": {
+    "initial_rows": 2830743,
+    "final_rows": 2519262,
+    "total_rows_removed": 311481,
+    "retention_percentage": 88.9965,
+    "dropped_empty_label_rows": 0,
+    "coerced_non_numeric_columns": [],
+    "infinite_cells_converted_to_nan": 4376,
+    "dropped_nan_or_inf_rows": 2867,
+    "dropped_negative_flow_rows": 150,
+    "dropped_duplicate_rows": 307070,
+    "dropped_conflicting_label_rows": 1394
+  },
+  "split_summary": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratification_mode": "multiclass_attack_category",
+    "train_rows": 2015409,
+    "test_rows": 503853,
+    "final_feature_count": 69,
+    "final_features": [
+      "Destination Port",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean",
+      "Fwd Packet Length Std",
+      "Bwd Packet Length Max",
+      "Bwd Packet Length Min",
+      "Bwd Packet Length Mean",
+      "Bwd Packet Length Std",
+      "Flow Bytes/s",
+      "Flow Packets/s",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Flow IAT Max",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Mean",
+      "Fwd IAT Std",
+      "Fwd IAT Max",
+      "Fwd IAT Min",
+      "Bwd IAT Total",
+      "Bwd IAT Mean",
+      "Bwd IAT Std",
+      "Bwd IAT Max",
+      "Bwd IAT Min",
+      "Fwd PSH Flags",
+      "Fwd URG Flags",
+      "Fwd Header Length",
+      "Bwd Header Length",
+      "Fwd Packets/s",
+      "Bwd Packets/s",
+      "Min Packet Length",
+      "Max Packet Length",
+      "Packet Length Mean",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "FIN Flag Count",
+      "SYN Flag Count",
+      "RST Flag Count",
+      "PSH Flag Count",
+      "ACK Flag Count",
+      "URG Flag Count",
+      "CWE Flag Count",
+      "ECE Flag Count",
+      "Down/Up Ratio",
+      "Average Packet Size",
+      "Avg Fwd Segment Size",
+      "Avg Bwd Segment Size",
+      "Subflow Fwd Packets",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "act_data_pkt_fwd",
+      "min_seg_size_forward",
+      "Active Mean",
+      "Active Std",
+      "Active Max",
+      "Active Min",
+      "Idle Mean",
+      "Idle Std",
+      "Idle Max",
+      "Idle Min"
+    ],
+    "zero_variance_columns_removed": [
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate"
+    ],
+    "train_balance": {
+      "total": 2015409,
+      "Normal": {
+        "label": 0,
+        "name": "Normal",
+        "count": 1675374,
+        "percentage": 83.1282
+      },
+      "Anomalous": {
+        "label": 1,
+        "name": "Anomalous",
+        "count": 340035,
+        "percentage": 16.8718
+      },
+      "imbalance_ratio": 4.9271
+    },
+    "test_balance": {
+      "total": 503853,
+      "Normal": {
+        "label": 0,
+        "name": "Normal",
+        "count": 418844,
+        "percentage": 83.1282
+      },
+      "Anomalous": {
+        "label": 1,
+        "name": "Anomalous",
+        "count": 85009,
+        "percentage": 16.8718
+      },
+      "imbalance_ratio": 4.9271
+    },
+    "multiclass_encoding_map": {
+      "BENIGN": 0,
+      "Bot": 1,
+      "DDoS": 2,
+      "DoS GoldenEye": 3,
+      "DoS Hulk": 4,
+      "DoS Slowhttptest": 5,
+      "DoS slowloris": 6,
+      "FTP-Patator": 7,
+      "Heartbleed": 8,
+      "Infiltration": 9,
+      "PortScan": 10,
+      "SSH-Patator": 11,
+      "Web Attack - Brute Force": 12,
+      "Web Attack - Sql Injection": 13,
+      "Web Attack - XSS": 14
+    }
+  },
+  "train_class_weights": {
+    "0": 0.60148,
+    "1": 2.963532
+  },
+  "balancing_report": {
+    "strategy": "stratified_undersample_to_balanced",
+    "max_samples_per_class": null,
+    "target_samples_per_class": 340035,
+    "before": {
+      "total": 2015409,
+      "Normal": {
+        "label": 0,
+        "name": "Normal",
+        "count": 1675374,
+        "percentage": 83.1282
+      },
+      "Anomalous": {
+        "label": 1,
+        "name": "Anomalous",
+        "count": 340035,
+        "percentage": 16.8718
+      },
+      "imbalance_ratio": 4.9271
+    },
+    "after": {
+      "total": 680070,
+      "Normal": {
+        "label": 0,
+        "name": "Normal",
+        "count": 340035,
+        "percentage": 50.0
+      },
+      "Anomalous": {
+        "label": 1,
+        "name": "Anomalous",
+        "count": 340035,
+        "percentage": 50.0
+      },
+      "imbalance_ratio": 1.0
+    }
+  },
+  "generated_figures": [
+    "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/results/figures/01_binary_class_distribution.png",
+    "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/results/figures/02_attack_type_distribution.png",
+    "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/results/figures/03_data_quality_audit.png",
+    "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/results/figures/04_top_feature_correlations.png",
+    "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/results/figures/05_train_test_balance_comparison.png"
+  ],
+  "saved_artifacts": {
+    "cleaned_dataset": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/cleaned_cicids2017.csv.gz",
+    "X_train": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/X_train.csv.gz",
+    "y_train": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/y_train.csv.gz",
+    "X_test": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/X_test.csv.gz",
+    "y_test": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/y_test.csv.gz",
+    "y_train_multiclass": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/y_train_multiclass.csv.gz",
+    "y_test_multiclass": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/y_test_multiclass.csv.gz",
+    "X_train_balanced": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/X_train_balanced.csv.gz",
+    "y_train_balanced": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/y_train_balanced.csv.gz",
+    "multiclass_label_encoder": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/multiclass_label_encoder.joblib",
+    "train_standard_scaler": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/train_standard_scaler.joblib",
+    "audit_json": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/results/reports/part1_audit_summary.json",
+    "preprocessing_report_md": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/results/reports/part1_preprocessing_report.md",
+    "preprocessing_metadata_json": "/Users/notfound/Downloads/Network-Traffic-Anomaly-Detection/dataset/processed/preprocessing_metadata.json"
+  }
+}
